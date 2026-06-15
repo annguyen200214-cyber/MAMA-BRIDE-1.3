@@ -270,8 +270,8 @@
     const BRIDGE_NAME = "[MAMA ST Bridge]";
     const VERSION = "0.1.0";
     const DEFAULT_MANIFEST = "./manifest.json";
-    const FALLBACK_BRIDGE_URL = "https://hasheeper.github.io/project-mama-ena/apps/st-bridge/bridge.js";
-    const PROD_APP_BASE_URL = "https://hasheeper.github.io/project-mama-ena";
+    const FALLBACK_BRIDGE_URL = " https://annguyen200214-cyber.github.io/Mama-Vietsub/apps/st-bridge/bridge.js";
+    const PROD_APP_BASE_URL = " https://annguyen200214-cyber.github.io/Mama-Vietsub";
     const LOCAL_APP_BASE_URL = "http://127.0.0.1:4173";
     function pushWindowCandidate(candidates, value) {
       try {
